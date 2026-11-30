@@ -282,7 +282,7 @@ ${v}`}class H extends Error{constructor({message:e,code:r,cause:n,name:s}){var a
           <span class="date-part" data-no-wbr>บ้านนิยาย</span>
         </span>
         <span class="auth-promo__line auth-promo__line--names">
-          <span class="date-part" data-no-wbr>J.Jusmin และ Mali_810</span>
+          <span class="date-part" data-no-wbr>J.Jusmin</span>
           <span class="auth-promo__once date-part" data-no-wbr>ครั้งแรก</span>
         </span>
       </p>
